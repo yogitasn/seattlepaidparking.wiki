@@ -12,7 +12,7 @@ This is a common business scenario, but it turns out that you have to do quite a
 * Use the file name captured in earlier step to copy the file stored in the Destination folder to final Datawarehouse table
 
 
-[Reference Link]( https://github.com/yogitasn/seattlepaidparking/blob/master/Documentation/DataFactoryDeltaLoadSteps.gif)
+![]( https://github.com/yogitasn/seattlepaidparking/blob/master/Documentation/DataFactoryDeltaLoadSteps.gif)
 
 There were performance issues while copying the data from Destination to Azure SQL DW as Data Factory was not utilizing the full capability of Polybase to do the copy. The last 4 steps were added to leverage Polybase in the copy activity. This helped in reduction of pipeline execution from original 45 mins to approx 20 mins
 
