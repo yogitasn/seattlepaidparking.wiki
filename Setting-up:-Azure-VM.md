@@ -6,5 +6,5 @@
 Please follow below steps to secrets in Azure key vault
 1. Click on connect on fileshare and note username and password
 2. Register a application in Azure Active Directory
-3. Add secrets fileshareusername and filesharepassword and set it to username and password in step 1
+3. Add secrets fileshareusername and filesharepassword under Azure Key vault and set it to username and password in step 1
 
